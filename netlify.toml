@@ -1,0 +1,4 @@
+[build]
+  command = "mkdir -p web functions && cp index.html owner.html barista.html menu.jpg web/ && cp coffee.mjs table.mjs functions/"
+  publish = "web"
+  functions = "functions"
